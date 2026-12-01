@@ -1,0 +1,21 @@
+[project]
+name = "subwatch"
+version = "0.1.0"
+description = "Local-first subscription tracker: finds subscriptions in your email and reminds you before they renew"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+subwatch = "subwatch.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
